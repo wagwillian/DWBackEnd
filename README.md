@@ -109,6 +109,3 @@ Use os IDs retornados pelo cadastro do cliente e da moto.
 - `DELETE http://localhost:8080/api/vendas/1`
 
 Ao excluir uma venda, a motocicleta associada volta a ficar disponível no estoque.
-
-## 7. Observações para a entrega
-O projeto contempla as entidades, repositórios e controladores, além dos endpoints CRUD solicitados no enunciado. Para concluir a atividade acadêmica, ainda será necessário executar a API no seu computador, realizar os testes no Postman e capturar as telas reais de POST, GET geral, GET por ID e DELETE. Também devem ser incluídos no PDF do trabalho o diagrama de caso de uso, a descrição do estudo de caso e o link do repositório GitHub.
